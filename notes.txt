@@ -1,0 +1,55 @@
+@mauritz.wicker
+14.04.2026
+
+Fetching MOA data for BHTOM targets
+
+MOA data
+- archival lists from 2000 onward
+- current-year alerts loaded separately
+- full event list saved in moa_fullEvents.csv
+
+Files:
+/prepare_MOA_ArchivalEventList.py
+    Loads the archival MOA event pages year by year.
+    Saves, for each year, the data in /moa_archivalLists/ as moaEvents_YEAR.csv
+    Run once for the archival backfill.
+
+/prepare_MOA_AlertsEventList.py
+    Loads the MOA alerts page for the current year.
+    Saves the table into /moa_archivalLists/ as moaEvents_CURRENTYEAR.csv
+    Run again whenever new alerts should be incorporated.
+
+/format_MOAfullList.py
+    Loads the yearly MOA tables and combines them.
+    Normalises event names and converts RA/Dec to degrees.
+    Output: moa_fullEvents.csv
+    Run every time the current-year table is refreshed.
+
+/xMatch_MOAcoords.py
+    Input RA and Dec for a target.
+    Cross-matches against moa_fullEvents.csv.
+    Downloads the MOA photometry, parses metadata / micro / calibration,
+    calibrates the light curve, and saves the final CSV in /processedData/.
+    Outputs:
+        In /xmatchedData/**name**/ it saves a JSON file with the matched MOA event.
+        The final light-curve CSV is in /processedData/*MOA_NAME*/.
+
+/loadview_MOAdata.py
+    Loads and plots the calibrated MOA data for a previously matched event.
+
+/run_XmatchMOA.py
+    Convenience wrapper to refresh the list, run the cross-match, and plot.
+
+Data dirs:
+/moa_archivalLists/
+    Yearly MOA event tables.
+/tempData/
+    Temporary downloaded .dat.gz and .dat files for matched events.
+/processedData/
+    Final calibrated MOA light curves.
+/xmatchedData/
+    Cross-match metadata JSON files.
+
+Data files:
+/moa_fullEvents.csv
+    Full MOA event list with formatted coordinates.

@@ -1,0 +1,10 @@
+{
+  "event_name": "MOA-2023-BLG-0018",
+  "page_url": "https://moaprime.massey.ac.nz/moaarchive/event/2023-BLG-018",
+  "phot_url": "https://moaprime.massey.ac.nz/moaarchive/event/phot/2023-BLG-018",
+  "calibration_equation": "I = 26.0644 - 2.5 log 10 (\u0394 Flux + 1332.1717)",
+  "ref_flux": 1332.1717,
+  "moa_band": "Red",
+  "zero_ref_flux": false,
+  "calibration_warning": null
+}

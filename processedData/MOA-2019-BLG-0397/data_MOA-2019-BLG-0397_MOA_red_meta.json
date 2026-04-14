@@ -1,0 +1,10 @@
+{
+  "event_name": "MOA-2019-BLG-0397",
+  "page_url": "https://moaprime.massey.ac.nz/moaarchive/event/2019-BLG-397",
+  "phot_url": "https://moaprime.massey.ac.nz/moaarchive/event/phot/2019-BLG-397",
+  "calibration_equation": "I = 27.6026 - 2.5 log 10 (\u0394 Flux + 0.0000)",
+  "ref_flux": 0.0,
+  "moa_band": "Red",
+  "zero_ref_flux": true,
+  "calibration_warning": "reference_flux_zero"
+}

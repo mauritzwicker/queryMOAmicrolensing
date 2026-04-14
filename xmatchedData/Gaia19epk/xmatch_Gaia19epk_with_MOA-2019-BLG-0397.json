@@ -1,0 +1,91 @@
+{
+    "Name": "Gaia19epk",
+    "ra_input": 272.72485,
+    "dec_input": -25.74608,
+    "MOA_Name": "MOA-2019-BLG-0397",
+    "MOA_year": 2019,
+    "MOA_event_suffix": "2019-BLG-0397",
+    "MOA_url": "https://moaprime.massey.ac.nz/moaarchive/event/2019-BLG-397",
+    "MOA_urldata": "https://moaprime.massey.ac.nz/moaarchive/event/phot/2019-BLG-397",
+    "pth_Temp_data": "/Users/mwicker/Documents/Other_Code/queryMOAmicrolensing/tempData/MOA-2019-BLG-0397",
+    "pth_Processed_data": "/Users/mwicker/Documents/Other_Code/queryMOAmicrolensing/processedData/MOA-2019-BLG-0397",
+    "separation_arcsec": 0.7381361088749454,
+    "moa_metadata": {
+        "Internal ID:": "gb18-R-3-23640",
+        "Discovery Date:": "2019-08-31T20:01:32",
+        "RA:": "+18:10:53.91",
+        "Dec:": "-25:44:46.00",
+        "CCDx:": "998.47",
+        "CCDy:": "2572.02",
+        "Assessment:": "microlensing"
+    },
+    "moa_micro": {
+        "title": "PSSL Parameters",
+        "params": {
+            "t_max_=_2458796.19_\u00b1_0.08_UT_(2019-Nov-8.69)": {
+                "value": "= 2458796.19 \u00b1 0.08 UT (2019-Nov-8.69)",
+                "uncertainty": null,
+                "unit": null,
+                "note": "(2019-Nov-8.69)",
+                "raw": [
+                    "t max = 2458796.19 \u00b1 0.08 UT (2019-Nov-8.69)",
+                    "= 2458796.19 \u00b1 0.08 UT (2019-Nov-8.69)",
+                    "2458796.19 \u00b1 0.08 UT (2019-Nov-8.69)",
+                    "\u00b1 0.08 UT (2019-Nov-8.69)",
+                    "0.08 UT (2019-Nov-8.69)",
+                    "(2019-Nov-8.69)"
+                ]
+            },
+            "t_E_=_62.94_\u00b1_0.53_days": {
+                "value": "= 62.94 \u00b1 0.53 days",
+                "uncertainty": null,
+                "unit": null,
+                "note": null,
+                "raw": [
+                    "t E = 62.94 \u00b1 0.53 days",
+                    "= 62.94 \u00b1 0.53 days",
+                    "62.94 \u00b1 0.53 days",
+                    "\u00b1 0.53 days",
+                    "0.53 days"
+                ]
+            },
+            "u_0_=_0.2649_\u00b1_0.2649": {
+                "value": "= 0.2649 \u00b1 0.2649",
+                "uncertainty": null,
+                "unit": null,
+                "note": null,
+                "raw": [
+                    "u 0 = 0.2649 \u00b1 0.2649",
+                    "= 0.2649 \u00b1 0.2649",
+                    "0.2649 \u00b1 0.2649",
+                    "\u00b1 0.2649",
+                    "0.2649"
+                ]
+            },
+            "I_base_=_16.27_\u00b1_0.19": {
+                "value": "= 16.27 \u00b1 0.19",
+                "uncertainty": null,
+                "unit": null,
+                "note": null,
+                "raw": [
+                    "I base = 16.27 \u00b1 0.19",
+                    "= 16.27 \u00b1 0.19",
+                    "16.27 \u00b1 0.19",
+                    "\u00b1 0.19",
+                    "0.19"
+                ]
+            }
+        }
+    },
+    "moa_calibration": {
+        "title": "Calibration",
+        "equation": "I = 27.6026 - 2.5 log 10 (\u0394 Flux + 0.0000)"
+    },
+    "moa_ref_flux": 0.0,
+    "moa_calibration_cleaned": "27.6026-2.5log(dflux+0.0000,10)",
+    "moa_band": "Red",
+    "moa_t_max": null,
+    "moa_umin": null,
+    "moa_tE": null,
+    "moa_alert_time_utc": "nan"
+}
